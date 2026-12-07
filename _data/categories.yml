@@ -1,6 +1,6 @@
 - name: "Acrylic"
   slug: "acrylic"
-  thumbnail: "/assets/images/categories/acrylic/IMG_8166.JPG"
+  thumbnail: "/assets/images/categories/acrylic/IMG_7781.JPG"
   images:
     - filename: "Blue.PNG"
       title: "Blue"
@@ -26,7 +26,7 @@
       path: "/assets/images/categories/drawing/IMG_8163.JPG"
 - name: "Mix Media"
   slug: "mix-media"
-  thumbnail: "/assets/images/categories/mix-media/Into the Sea.PNG"
+  thumbnail: "/assets/images/categories/mix-media/Journey Together.PNG"
   images:
     - filename: "Into the Sea.PNG"
       title: "Into The Sea"
@@ -59,7 +59,7 @@
       path: "/assets/images/categories/prints/Mermaid Linoleum Print.PNG"
 - name: "Sculpture"
   slug: "sculpture"
-  thumbnail: "/assets/images/categories/sculpture/IMG_8199.JPG"
+  thumbnail: "/assets/images/categories/sculpture/IMG_8174.JPG"
   images:
     - filename: "clay-fox.jpg"
       title: "Clay Fox"
